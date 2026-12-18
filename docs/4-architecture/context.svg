@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1070" height="440" viewBox="0 0 1070 440">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#555"/></marker></defs>
+<rect width="1070" height="440" fill="white"/>
+<g font-family="Arial, sans-serif">
+<text x="535.0" y="27" text-anchor="middle" font-size="19" fill="#202020" font-weight="bold">System Context View: Campus Parking Permit System</text>
+<rect x="25" y="58" width="190" height="130" rx="4" fill="#355878" stroke="#283e52"/>
+<text x="120.0" y="101.5" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold">Driver</text>
+<text x="120.0" y="118.5" text-anchor="middle" font-size="11" fill="#fff" font-weight="normal">[Person]</text>
+<text x="120.0" y="137.5" text-anchor="middle" font-size="13" fill="#fff" font-weight="normal">Requests and checks</text>
+<text x="120.0" y="156.5" text-anchor="middle" font-size="13" fill="#fff" font-weight="normal">parking permits.</text>
+<rect x="25" y="260" width="190" height="130" rx="4" fill="#355878" stroke="#283e52"/>
+<text x="120.0" y="303.5" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold">Security Officer</text>
+<text x="120.0" y="320.5" text-anchor="middle" font-size="11" fill="#fff" font-weight="normal">[Person]</text>
+<text x="120.0" y="339.5" text-anchor="middle" font-size="13" fill="#fff" font-weight="normal">Reviews parking permit</text>
+<text x="120.0" y="358.5" text-anchor="middle" font-size="13" fill="#fff" font-weight="normal">requests.</text>
+<rect x="430" y="150" width="255" height="140" rx="4" fill="#44759d" stroke="#283e52"/>
+<text x="557.5" y="198.5" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold">Campus Parking Permit System</text>
+<text x="557.5" y="215.5" text-anchor="middle" font-size="11" fill="#fff" font-weight="normal">[Software System]</text>
+<text x="557.5" y="234.5" text-anchor="middle" font-size="13" fill="#fff" font-weight="normal">Stores and processes campus</text>
+<text x="557.5" y="253.5" text-anchor="middle" font-size="13" fill="#fff" font-weight="normal">parking permit requests.</text>
+<rect x="865" y="150" width="180" height="140" rx="4" fill="#727272" stroke="#283e52"/>
+<text x="955.0" y="198.5" text-anchor="middle" font-size="16" fill="#fff" font-weight="bold">Email Service</text>
+<text x="955.0" y="215.5" text-anchor="middle" font-size="11" fill="#fff" font-weight="normal">[Software System]</text>
+<text x="955.0" y="234.5" text-anchor="middle" font-size="13" fill="#fff" font-weight="normal">Delivers notifications</text>
+<text x="955.0" y="253.5" text-anchor="middle" font-size="13" fill="#fff" font-weight="normal">to security officers.</text>
+<polyline points="215,123 330,123 430,195" stroke="#555" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<text x="320" y="88" text-anchor="middle" font-size="12" fill="#202020" font-weight="normal">Requests and views permits</text>
+<text x="320" y="104" text-anchor="middle" font-size="12" fill="#202020" font-weight="normal">[HTTPS]</text>
+<polyline points="215,325 330,325 430,245" stroke="#555" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<text x="320" y="344" text-anchor="middle" font-size="12" fill="#202020" font-weight="normal">Reviews permits</text>
+<text x="320" y="360" text-anchor="middle" font-size="12" fill="#202020" font-weight="normal">[HTTPS]</text>
+<polyline points="685,220 865,220" stroke="#555" stroke-width="1.7" fill="none" marker-end="url(#arrow)"/>
+<text x="775" y="172" text-anchor="middle" font-size="12" fill="#202020" font-weight="normal">Sends pending email</text>
+<text x="775" y="188" text-anchor="middle" font-size="12" fill="#202020" font-weight="normal">notifications</text>
+<text x="775" y="204" text-anchor="middle" font-size="12" fill="#202020" font-weight="normal">[SMTP]</text>
+</g>
+</svg>

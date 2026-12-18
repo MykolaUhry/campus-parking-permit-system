@@ -1,0 +1,25 @@
+@startuml use-case-diagram
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Driver" as Driver
+actor "Security Officer" as Officer
+
+rectangle "Campus Parking Permit System" {
+    usecase "UC1: Browse Parking Options" as UC1
+    usecase "UC2: Request Parking Permit" as UC2
+    usecase "UC3: Cancel Parking Permit" as UC3
+    usecase "UC4: Review Parking Permit" as UC4
+    usecase "UC5: View Parking Permit" as UC5
+}
+
+actor "Email Service" as Email <<system>>
+
+Driver -- UC1
+Driver -- UC2
+Driver -- UC3
+Driver -- UC5
+Officer -- UC4
+Officer -- UC5
+UC2 -- Email
+@enduml
